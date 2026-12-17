@@ -1,3 +1,5 @@
+package dav3;
+
 class Product {
     private double price;
     private String expirationDate;

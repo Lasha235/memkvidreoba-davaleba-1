@@ -1,3 +1,5 @@
+package dav3;
+
 class Cake extends Product {
     private double weight;
 

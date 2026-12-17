@@ -1,3 +1,5 @@
+package dav2;
+
 class Rectangle extends Figure {
     private double length;
     private double width;

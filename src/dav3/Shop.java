@@ -1,3 +1,5 @@
+package dav3;
+
 class Shop {
     private Product[] products;
 

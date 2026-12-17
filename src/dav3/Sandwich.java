@@ -1,3 +1,5 @@
+package dav3;
+
 class Sandwich extends Product {
     private double length;
 
@@ -12,5 +14,22 @@ class Sandwich extends Product {
 
     public void setLength(double length) {
         this.length = length;
+    }
+
+    static class Milk extends Product {
+        private double volume;
+
+        public Milk(double price, String expirationDate, double volume) {
+            super(price, expirationDate);
+            this.volume = volume;
+        }
+
+        public double getVolume() {
+            return volume;
+        }
+
+        public void setVolume(double volume) {
+            this.volume = volume;
+        }
     }
 }

@@ -1,3 +1,4 @@
+package dav2;
 
 class Triangle extends Figure {
     private double side1;

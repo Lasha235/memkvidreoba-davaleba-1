@@ -1,4 +1,6 @@
-class Person {
+package dav1;
+
+public class Person {
     private String name;
     private String surname;
     private int age;
@@ -31,40 +33,5 @@ class Person {
 
     public void setAge(int age) {
         this.age = age;
-    }
-}
-
-class Employee extends Person {
-    private int employeeID;
-
-    public Employee(String name, String surname, int age, int employeeID) {
-        super(name, surname, age);
-        this.employeeID = employeeID;
-    }
-
-    public int getEmployeeID() {
-        return employeeID;
-    }
-
-    public void setEmployeeID(int employeeID) {
-        this.employeeID = employeeID;
-    }
-}
-
-class Manager extends Employee {
-    private int managerID;
-
-    public Manager(String name, String surname, int age,
-                   int employeeID, int managerID) {
-        super(name, surname, age, employeeID);
-        this.managerID = managerID;
-    }
-
-    public int getManagerID() {
-        return managerID;
-    }
-
-    public void setManagerID(int managerID) {
-        this.managerID = managerID;
     }
 }

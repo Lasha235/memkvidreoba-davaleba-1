@@ -1,4 +1,4 @@
-import dav2.Figure;
+package dav2;
 
 class Circle extends Figure {
     private double radius;

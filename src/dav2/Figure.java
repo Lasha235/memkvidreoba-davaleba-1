@@ -1,3 +1,5 @@
+package dav2;
+
 class Figure {
     public double getArea() {
         return 0;
